@@ -16,14 +16,13 @@
 ---
 
 ### 🌐 Network Engineering
-
+![Ericsson](https://img.shields.io/badge/Ericsson-0082F0?logo=ericsson&logoColor=white)
 ![L2](https://img.shields.io/badge/L2_스위칭-FF6F00?logo=cisco&logoColor=white)
 ![L3](https://img.shields.io/badge/L3_라우팅-E65100?logo=cisco&logoColor=white)
 ![BGP](https://img.shields.io/badge/BGP-0A66C2?logo=cisco&logoColor=white)
 ![EGP](https://img.shields.io/badge/EGP-0A66C2?logo=cisco&logoColor=white)
 ![IP](https://img.shields.io/badge/IP_Networking-1BA0E2?logo=cisco&logoColor=white)
 ![Core](https://img.shields.io/badge/5G_·_LTE_코어망-004B87?logo=cisco&logoColor=white)
-![Ericsson](https://img.shields.io/badge/Ericsson-0082F0?logo=ericsson&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
 
 **운영 역량**
