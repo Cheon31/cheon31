@@ -31,6 +31,17 @@
 ![Core](https://img.shields.io/badge/5G_·_LTE_코어망-0A66C2?logo=cisco&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
 
+### 🎓 Certifications
+
+**보유**
+![정보처리기사](https://img.shields.io/badge/정보처리기사-취득-success)
+![정보통신기사](https://img.shields.io/badge/정보통신기사-취득-success)
+
+**준비 중** 📚
+![SQLD](https://img.shields.io/badge/SQLD-준비중-yellow)
+![정보보안기사](https://img.shields.io/badge/정보보안기사-준비중-yellow)
+![CCNA](https://img.shields.io/badge/CCNA-준비중-yellow)
+
 ---
 
 ### 📦 About
