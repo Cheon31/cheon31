@@ -36,9 +36,9 @@
 **보유**
 ![정보처리기사](https://img.shields.io/badge/정보처리기사-취득-success)
 ![정보통신기사](https://img.shields.io/badge/정보통신기사-취득-success)
+![SQLD](https://img.shields.io/badge/SQLD-취득-success)
 
 **준비 중** 📚
-![SQLD](https://img.shields.io/badge/SQLD-준비중-yellow)
 ![정보보안기사](https://img.shields.io/badge/정보보안기사-준비중-yellow)
 ![CCNA](https://img.shields.io/badge/CCNA-준비중-yellow)
 
