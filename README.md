@@ -21,7 +21,11 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 
-![Networking](https://img.shields.io/badge/5G_·_LTE_코어망-0A66C2?logo=cisco&logoColor=white)
+### 🌐 Network
+
+![L2](https://img.shields.io/badge/L2_스위칭-FF6F00?logo=cisco&logoColor=white)
+![L3](https://img.shields.io/badge/L3_라우팅-E65100?logo=cisco&logoColor=white)
+![Core](https://img.shields.io/badge/5G_·_LTE_코어망-0A66C2?logo=cisco&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
 
 ---
@@ -31,7 +35,7 @@
 - 🔭 네트워크 인프라 · 통신 코어망을 다루고, 퇴근 후엔 개인 도구를 만듭니다
 - 🧰 직접 쓰려고 만든 iOS·Android·Windows·웹 유틸리티가 여럿
 - 🔒 저장소는 대부분 **비공개** — 이름 그대로 "비밀 프로그램 저장소" 입니다
-- 🌱 요즘 관심사: Kubernetes · 네트워크 자동화 · iOS 백그라운드
+- 🌱 요즘 관심사: **L2 스위칭 · L3 라우팅** · 5G/LTE 코어망 · Kubernetes · 네트워크 자동화
 
 ---
 
